@@ -53,7 +53,7 @@ These include:
 - **Settings**, including:
     - **Play notes on click**
     - **Wrap playheads**
-        - When wrap playheads is on,&nbsp; playheads that exit any side of the grid will appear on the opposite side.
+        - When wrap playheads is on playheads that exit any side of the grid will appear on the opposite side.
     - **Show confirmation prompts when removing things**
     - **MIDI outputs**
         - Here you can select which output(s) you want Acheron to send MIDI data to.
