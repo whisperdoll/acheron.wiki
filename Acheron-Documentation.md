@@ -118,8 +118,8 @@ These include:
         - **Pulse Every***
           - Number of ticks to wait between emitting playheads from generator tokens.
 
-### Layer:
-- Each layer is it's own separate hex grid.
+### Layer
+- Each layer is its own separate hex grid.
 - Layers can be used to play multiple instruments, at multiple tempos, or simply to create melodies that don't interact with each other.
 - The layer controls are located at the top center of the window, from here you can create, delete, and rename layers.
 - The layer tab in the lefthand panel controls the settings of the currently selected layer. It contains all of the same properties as the player tab (inherited from the player tab by default) as well as the following:
@@ -190,7 +190,7 @@ Emits playheads in the chosen direction. It has the following properties, editab
   - Position in the cycle defined by **pulse every** at which playheads are emitted.
   - For example, if **pulse every** is set to four, and **offset** is set to one, the following pattern will result, with 0 representing the emission of a playhead: x0xxx0xxx0xxx0xx...
 
-### Rebound token:
+### Rebound token
 Changes the direction of any playhead that enters the hex it is located on. It has the following properties, editable in the righthand panel:
 - **Probability***
   - see the probability section of the note token documentation.
@@ -199,14 +199,14 @@ Changes the direction of any playhead that enters the hex it is located on. It h
   - See the gate section of the note token documentation.
 
 ### Skip token
-Moves any playhead that enters it in the direction it's currently going (or the direction of a rebound token on the same hex) by the specified amount. Supports negative numbers, allowing a playhead to "skip backwards" in the opposite of it's current direction. It has the following properties, editable in the righthand panel:
+Moves any playhead that enters it in the direction it's currently going (or the direction of a rebound token on the same hex) by the specified amount. Supports negative numbers, allowing a playhead to "skip backwards" in the opposite of its current direction. It has the following properties, editable in the righthand panel:
 - **Probability***
   - see the probability section of the note token documentation.
 - **Skip Amount***
 - **Gate***
   - See the gate section of the note token documentation.
 
-### Split token:
+### Split token
 When a playhead enters a hex with a split token, a playhead is generated in every direction except the one the initial playhead came from, unless **Bounceback** is turned on, in which case it generates one that way too. It has the following properties, editable in the righthand panel:
 - **Probability***
   - see the probability section of the note token documentation.
@@ -215,8 +215,8 @@ When a playhead enters a hex with a split token, a playhead is generated in ever
 - **Bounceback***
                 
 
-### Absorb token:
-Deletes any playhead that enters it's hex. It has the following properties, editable in the righthand panel:
+### Absorb token
+Deletes any playhead that enters its hex. It has the following properties, editable in the righthand panel:
 - **Probability***
   - see the probability section of the note token documentation.
 - **Gate***
