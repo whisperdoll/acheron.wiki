@@ -42,13 +42,9 @@ At the top of the window. Contains the following items:
         - Links to the credits section of [README.md][1] on the Acheron GitHub.</p>
 
 ### Composition
-
 An Acheron document.
-
 Options that apply to the whole composition (or all compositions) are located in the bar at the bottom center of the window.
-
 These include:
-
 - **Play/Pause** (or press enter)
 - **Settings**, including:
     - **Play notes on click**
@@ -71,79 +67,77 @@ These include:
     - Links to the [Bug Report][2] page on the Acheron GitHub.
 
 ### Tick
-- Time between beats, defined by the **player** or **layer** tempo.
+Time between beats, defined by the **player** or **layer** tempo.
 
 ### Hex
-- One of the 204 hexagonal cells in the grid at the center of the window, each corresponding to a musical note on the **[harmonic table](https://en.wikipedia.org/wiki/Harmonic_table_note_layout)**
+One of the 204 hexagonal cells in the grid at the center of the window, each corresponding to a musical note on the **[harmonic table](https://en.wikipedia.org/wiki/Harmonic_table_note_layout)**
 
 ### LFO
-- Low frequency oscillator. Can be used to control most properties, by selecting 'lfo' in the **control mode** menu next to the propery name.
-- When a property's **control mode** is set to **lfo**, a button appears under the property, allowing you to edit the properties of the lfo. These include:
-  - **LFO Type**
-    - Can be set to **Sin**, **Square**, **Random**, **Sequence**, or **Sawtooth**
-  - **Minimum Value**
-  - **Maximum Value**
-  - **Period**
-    - The time it takes the lfo to complete a cycle.
-  - **Low Period** (square only)
-    - the time spent every cycle at the minimum value
-  - **High Period** (square only)
-    - the time spent every cycle at the maximum value
+Low frequency oscillator. Can be used to control most properties, by selecting 'lfo' in the **control mode** menu next to the propery name.
+When a property's **control mode** is set to **lfo**, a button appears under the property, allowing you to edit the properties of the lfo. These include:
+- **LFO Type**
+  - Can be set to **Sin**, **Square**, **Random**, **Sequence**, or **Sawtooth**
+- **Minimum Value**
+- **Maximum Value**
+- **Period**
+  - The time it takes the lfo to complete a cycle.
+- **Low Period** (square only)
+  - the time spent every cycle at the minimum value
+- **High Period** (square only)
+  - the time spent every cycle at the maximum value
 ### Properties
-- Properties are located in the panels on the left and right sides of the window.
-  - The lefthand panel contains **global (player tab)** and **layer specific (layer tab)** properties.
-  - The righthand panel contains properties relating to **individual tokens**.
-- To change the **control mode** of a property, use the menu immediately to the right of the property name.
-  - Properties followed by a * in this document can be controlled by **lfos**.
-  - Properties followed by a ^ in this document can be **inherited** from the **player** or **layer** settings, and usually are by default.
+Properties are located in the panels on the left and right sides of the window.
+- The lefthand panel contains **global (player tab)** and **layer specific (layer tab)** properties.
+- The righthand panel contains properties relating to **individual tokens**.
+To change the **control mode** of a property, use the menu immediately to the right of the property name.
+- Properties followed by a * in this document can be controlled by **lfos**.
+- Properties followed by a ^ in this document can be **inherited** from the **player** or **layer** settings, and usually are by default.
 
 ### Player
-- The player tab in the lefthand panel defines global settings for the composition.
-  - It has the following user editable properties:
-
-      - **Note settings**
-        - **Transpose***
-        - **Tempo*** (in beats per minute)
-        - **Bar Length***
-          - Controls when volume is determined by the **emphasis** property (first beat of each bar) or the **velocity** property (all other beats.)
-        - **Velocity***
-          - MIDI note velocity. Usually controls the volume of notes.
-        - **Emphasis***
-          - Overrides velocity on the first beat of each bar.
-        - **Note Length*** (in seconds)
-      - Generator settings:
-        - **Time to Live***
-          - Number of ticks to wait before automatically deleting playheads.
-        - **Pulse Every***
-          - Number of ticks to wait between emitting playheads from generator tokens.
+The player tab in the lefthand panel defines global settings for the composition. It has the following user editable properties:
+- **Note settings**
+  - **Transpose***
+  - **Tempo*** (in beats per minute)
+  - **Bar Length***
+    - Controls whether volume is determined by the **emphasis** property (first beat of each bar) or the **velocity** property (all other beats.)
+  - **Velocity***
+    - MIDI note velocity. Usually controls the volume of notes.
+  - **Emphasis***
+    - Overrides velocity on the first beat of each bar.
+  - **Note Length*** (in seconds)
+- Generator settings:
+  - **Time to Live***
+    - Number of ticks to wait before automatically deleting playheads.
+  - **Pulse Every***
+    - Number of ticks to wait between emitting playheads from generator tokens.
 
 ### Layer
-- Each layer is its own separate hex grid.
-- Layers can be used to play multiple instruments, at multiple tempos, or simply to create melodies that don't interact with each other.
-- The layer controls are located at the top center of the window, from here you can create, delete, and rename layers.
-- The layer tab in the lefthand panel controls the settings of the currently selected layer. It contains all of the same properties as the player tab (inherited from the player tab by default) as well as the following:
+Each layer is its own separate hex grid.
+Layers can be used to play multiple instruments, at multiple tempos, or simply to create melodies that don't interact with each other.
+The layer controls are located at the top center of the window, from here you can create, delete, and rename layers.
+The layer tab in the lefthand panel controls the settings of the currently selected layer. It contains all of the same properties as the player tab (inherited from the player tab by default) as well as the following:
     
-  - **Enabled***
-    - enable or disable the layer
-  - **MIDI channel*** (1-16)
-  - **Key***
-    - When a key is selected, the notes in that key are highlighted, and note tokens not in the selected key won't play
+- **Enabled***
+  - enable or disable the layer
+- **MIDI channel*** (1-16)
+- **Key***
+  - When a key is selected, the notes in that key are highlighted, and note tokens not in the selected key won't play
 
 ### Playhead
-- A red hex that moves across the grid, one hex at a time, each tick.
-- Playheads are emitted by **generator tokens**.
-- A midi note plays when a playhead enters a hex containing a **note token**.
-- Playheads have the properties **direction** and **lifespan** (number of ticks before deletion)
-  - These properties are not directly editable by the user. instead, they are manipulated by placing **tokens**.
+A red hex that moves across the grid, one hex at a time, each tick.
+Playheads are emitted by **generator tokens**.
+A midi note plays when a playhead enters a hex containing a **note token**.
+Playheads have the properties **direction** and **lifespan** (number of ticks before deletion)
+- These properties are not directly editable by the user. instead, they are manipulated by placing **tokens**.
 
 ### Tokens
-- Tokens create and manipulate playheads.
-- You can place tokens on the selected hex using the **add token** button near the top of the righthand panel, or by **right clicking** on a hex, or with user definable **keyboard shortcuts**.
-- You can remove tokens by clicking the **red x** at the top right of the panel of the desired token, or by **right clicking** on a hex, or by combining your user defined **keyboard shortcuts** with the **Alt key**.
-- Pressing **delete** will remove all tokens from the selected hex.
-- One way that Acheron differs from Elysium is that Acheron allows **multiple tokens of the same type on a single hex**.
-- You may also **drag and drop** tokens from one location on the grid to another (hold shift while dragging to copy)
-- Users can create their own tokens with json and javascript, for more information see the [custom token documentation][3]
+Tokens create and manipulate playheads.
+You can place tokens on the selected hex using the **add token** button near the top of the righthand panel, or by **right clicking** on a hex, or with user definable **keyboard shortcuts**.
+You can remove tokens by clicking the **red x** at the top right of the panel of the desired token, or by **right clicking** on a hex, or by combining your user defined **keyboard shortcuts** with the **Alt key**.
+Pressing **delete** will remove all tokens from the selected hex.
+One way that Acheron differs from Elysium is that Acheron allows **multiple tokens of the same type on a single hex**.
+You may also **drag and drop** tokens from one location on the grid to another (hold shift while dragging to copy)
+Users can create their own tokens with json and javascript, for more information see the [custom token documentation][3]
 
 ## Built in tokens
 Acheron currently comes with the following tokens:
