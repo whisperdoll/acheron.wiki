@@ -6,11 +6,11 @@ Demo video by [hellvalleyskytrees](https://twitter.com/hvst_music) here: https:/
 
 Download the latest Acheron release here: https://github.com/SongSing/acheron/releases
 
-The current version as of this writing is **1.1.1**
+The current version as of this writing is **1.1.2**
 
 ## Setup
 
-Extract the zip file and run **Acheron.exe**, then **enable the built in tokens** in the **Manage Tokens** window, as described below.
+Extract the zip file and run **Acheron.exe**.
 
 Please note that Acheron is a **MIDI sequencer**, and as such produces no sound on its own.
 
@@ -60,7 +60,6 @@ These include:
         - If you want to use Acheron with your DAW of choice rather than a hardware device, you'll need a **MIDI loopback driver** such as **[loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html)**
 - **Manage Tokens**
     - This is where you can add and enable/disable token types. Tokens **must** be **enabled** here to add them to a composition.
-    - **<span style="color:#e74c3c">The first time you run Acheron</span>, **click **Manage Tokens,** then**<span style="color:#e74c3c"> enable all of the tokens</span>.**
     - <span style="color:#e74c3c">**IMPORTANT**</span>: If you don't see any tokens in the Manage Tokens window, please make sure the **token search paths** include **/tokens/** in the root of the Acheron Folder.
     - Optionally you may choose a **keyboard shortcut** for each token type.
 - **Show/Hide inspector** 
@@ -124,10 +123,10 @@ These include:
 - The layer controls are located at the top center of the window, from here you can create, delete, and rename layers.
 - The layer tab in the lefthand panel controls the settings of the currently selected layer. It contains all of the same properties as the player tab (inherited from the player tab by default) as well as the following:
     
-  - **Enabled**
+  - **Enabled***
     - enable or disable the layer
-  - **MIDI channel** (1-16)
-  - **Key**
+  - **MIDI channel*** (1-16)
+  - **Key***
     - When a key is selected, the notes in that key are highlighted, and note tokens not in the selected key won't play
 
 ### Playhead
