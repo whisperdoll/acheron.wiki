@@ -1,22 +1,26 @@
-# Acheron v1.1.2 Documentation
+# Acheron v1.1.3 Documentation
 
 Acheron is an Electron-based recreation of [Elysium](https://github.com/mmower/elysium), a probabilistic generative MIDI sequencer.
 
 Demo video by [hellvalleyskytrees](https://twitter.com/hvst_music) here: https://www.youtube.com/watch?v=BkXd8Xn45_k
 
-Download the latest Acheron release here: https://github.com/SongSing/acheron/releases
-
-The current version as of this writing is **1.1.2**
+You can support the development of this software here: https://www.patreon.com/whisperdoll
 
 ## Setup
+
+Download the latest Acheron release here: https://github.com/SongSing/acheron/releases
+
+The current version as of this writing is **1.1.3**
 
 Extract the zip file and run **Acheron.exe**.
 
 Please note that Acheron is a **MIDI sequencer**, and as such produces no sound on its own.
 
-You'll need a **Digital Audio Workstation** and **MIDI loopback driver**, or a **MIDI interface** and a physical **MIDI device**.
+You'll need a **Digital Audio Workstation** (or other VST host/MIDI receiving application) and **MIDI loopback driver**, or a **MIDI interface** and a physical **MIDI device**.
 
-Visit the **GitHub page** for more information, or to contribute. https://github.com/SongSing/acheron
+Visit the main **GitHub page** for more information, or to contribute: https://github.com/SongSing/acheron
+
+**IMPORTANT**: If you don't see all of the tokens in the **Add Token** menu, please click on **Manage Tokens** in the bar at the bottom of the window and make sure the **token search paths** include **/tokens/** in the root of the current Acheron version's folder, and that all of the tokens are enabled.
 
 ## Glossary
 
@@ -26,20 +30,28 @@ The following is a list of terms used by Acheron and their definitions, includin
 
 At the top of the window. Contains the following items:
 - **File**
-    - **Open Composition** (Ctrl+O)
-    - **Save Composition as** (Ctrl+S)
-    - **Close** (Ctrl+W)
+  - **Open Composition** (Ctrl+O)
+  - **Save Composition as** (Ctrl+S)
+  - **Close** (Ctrl+W)
+- **Layer**
+  - **Add Layer** (Ctrl-Shift-N)
 - **View**
-    - **Toggle Full Screen** (F11)
+  - **Toggle Full Screen** (F11)
+  - **Toggle Left Column** (Ctrl-L)
+    - Show or hide the column on the left, containing the player and layer properties.
+  - **Toggle Inspector** (Ctrl-I)
+    - Show or hide the column on the right, containing individual token properties.
+  - **Toggle Multilayer Mode** (Ctrl-M)
+    - Allows you to view all layers at once. Note that you can still add and remove tokens in this mode.
 - **Help**
-    - **Documentation**
-        - Links to this page
-    - **Troubleshooting**
-        - Links to the troubleshooting section of [README.md][1] on the Acheron GitHub.
-    - **Report a Bug**
-        - Links to the [Bug Report][2] page on the Acheron GitHub.
-    - **Credits**
-        - Links to the credits section of [README.md][1] on the Acheron GitHub.</p>
+  - **Documentation**
+    - Links to this page
+  - **Troubleshooting**
+    - Links to the troubleshooting section of [README.md][1] on the Acheron GitHub.
+  - **Report a Bug**
+    - Links to the [Bug Report][2] page on the Acheron GitHub.
+  - **Credits**
+    - Links to the credits section of [README.md][1] on the Acheron GitHub.</p>
 
 ### Composition
 An Acheron document.
@@ -49,22 +61,23 @@ These include:
 - **Settings**, including:
     - **Play notes on click**
     - **Wrap playheads**
-        - When wrap playheads is on playheads that exit any side of the grid will appear on the opposite side.
+        - When wrap playheads is on, playheads that exit any side of the grid will appear on the opposite side.
     - **Show confirmation prompts when removing things**
     - **MIDI outputs**
         - Here you can select which output(s) you want Acheron to send MIDI data to.
         - If you want to use Acheron with your DAW of choice rather than a hardware device, you'll need a **MIDI loopback driver** such as **[loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html)**
 - **Manage Tokens**
-    - This is where you can add and enable/disable token types. Tokens **must** be **enabled** here to add them to a composition.
-    - <span style="color:#e74c3c">**IMPORTANT**</span>: If you don't see any tokens in the Manage Tokens window, please make sure the **token search paths** include **/tokens/** in the root of the Acheron Folder.
-    - Optionally you may choose a **keyboard shortcut** for each token type.
-- **Show/Hide inspector** 
-    - Toggles visibility of the righthand panel
-- **Toggle MultiLayer Mode**
-    - Allows you to view all layers at once.
-    - Note that you can still add and remove tokens in this mode.
+  - This is where you can add and enable/disable token types. Tokens must be enabled here to add them to a composition.
+  - If you don't see all of the tokens in the Manage Tokens window, please make sure the **token search paths** include **/tokens/** in the root of the most recent Acheron version's folder.
+  - Optionally you may choose a **keyboard shortcut** for each token type.
+- **Show/Hide inspector** (Ctrl-I)
+  - Toggles visibility of the column on the right, containing individual token properties.
+- **Toggle MultiLayer Mode** (Ctrl-M)
+  - Allows you to view all layers at once. Note that you can still add and remove tokens in this mode.
 - **Report a Bug**
-    - Links to the [Bug Report][2] page on the Acheron GitHub.
+  - Links to the [Bug Report][2] page on the Acheron GitHub.
+- **Support on Patreon**
+  - Links to https://www.patreon.com/whisperdoll where you can support the development of this software.
 
 ### Tick
 Time between beats, defined by the **player** or **layer** tempo.
@@ -73,24 +86,24 @@ Time between beats, defined by the **player** or **layer** tempo.
 One of the 204 hexagonal cells in the grid at the center of the window, each corresponding to a musical note on the **[harmonic table](https://en.wikipedia.org/wiki/Harmonic_table_note_layout)**
 
 ### LFO
-Low frequency oscillator. Can be used to control most properties, by selecting 'lfo' in the **control mode** menu next to the propery name.
-When a property's **control mode** is set to **lfo**, a button appears under the property, allowing you to edit the properties of the lfo. These include:
+Low frequency oscillator. Can be used to control most properties, by selecting 'LFO' in the **control mode** menu next to the propery name.
+When a property's **control mode** is set to **LFO**, a button appears under the property, allowing you to edit the properties of the LFO. These include:
 - **LFO Type**
   - Can be set to **Sin**, **Square**, **Random**, **Sequence**, or **Sawtooth**
 - **Minimum Value**
 - **Maximum Value**
 - **Period**
-  - The time it takes the lfo to complete a cycle.
-- **Low Period** (square only)
-  - the time spent every cycle at the minimum value
-- **High Period** (square only)
-  - the time spent every cycle at the maximum value
+  - The time it takes the LFO to complete a cycle.
+- **Low Period** (Square only)
+  - The time spent every cycle at the minimum value
+- **High Period** (Square only)
+  - The time spent every cycle at the maximum value
 ### Properties
 Properties are located in the panels on the left and right sides of the window.
 - The lefthand panel contains **global (player tab)** and **layer specific (layer tab)** properties.
 - The righthand panel contains properties relating to **individual tokens**.
 To change the **control mode** of a property, use the menu immediately to the right of the property name.
-- Properties followed by a * in this document can be controlled by **lfos**.
+- Properties followed by a * in this document can be controlled by **LFOs**.
 - Properties followed by a ^ in this document can be **inherited** from the **player** or **layer** settings, and usually are by default.
 
 ### Player
@@ -104,7 +117,12 @@ The player tab in the lefthand panel defines global settings for the composition
     - MIDI note velocity. Usually controls the volume of notes.
   - **Emphasis***
     - Overrides velocity on the first beat of each bar.
-  - **Note Length*** (in seconds)
+  - **Tempo Sync***
+    - When **Tempo Sync** is on, **Note Length** is measured in **Ticks** (beats).
+    - When **Tempo Sync** is off, **Note Length** is measured in seconds.
+    - **Tempo Sync** is on by default.
+  - **Note Length***
+
 - Generator settings:
   - **Time to Live***
     - Number of ticks to wait before automatically deleting playheads.
@@ -114,7 +132,7 @@ The player tab in the lefthand panel defines global settings for the composition
 ### Layer
 Each layer is its own separate hex grid.
 Layers can be used to play multiple instruments, at multiple tempos, or simply to create melodies that don't interact with each other.
-The layer controls are located at the top center of the window, from here you can create, delete, and rename layers.
+The layer controls are located at the top center of the window, from here you can select, create, delete, and rename layers.
 The layer tab in the lefthand panel controls the settings of the currently selected layer. It contains all of the same properties as the player tab (inherited from the player tab by default) as well as the following:
     
 - **Enabled***
@@ -175,7 +193,7 @@ Emits playheads in the chosen direction. It has the following properties, editab
   - When set to **impact**, playheads are emitted when a playhead enters the hex containing the token.
   - When set to **MIDI**, playheads are emitted when the user plays the midi note corresponding to the hex containing the token. This is not implemented yet.
 - **Probability***
-  - see the probability section of the note token documentation.
+  - See the probability section of the note token documentation.
 - **Direction***
 - **Pulse every***^
   - Number of ticks to wait between emitting playheads.
@@ -186,7 +204,7 @@ Emits playheads in the chosen direction. It has the following properties, editab
 ### Rebound token
 Changes the direction of any playhead that enters the hex it is located on. It has the following properties, editable in the righthand panel:
 - **Probability***
-  - see the probability section of the note token documentation.
+  - See the probability section of the note token documentation.
 - **Direction***
 - **Gate***
   - See the gate section of the note token documentation.
@@ -207,13 +225,36 @@ When a playhead enters a hex with a split token, a playhead is generated in ever
   - See the gate section of the note token documentation.
 - **Bounceback***
                 
-
 ### Absorb token
 Deletes any playhead that enters its hex. It has the following properties, editable in the righthand panel:
+- **Probability***
+  - See the probability section of the note token documentation.
+- **Gate***
+  - See the gate section of the note token documentation.
+
+### Wormhole token
+Transports any playhead that enters its hex to the location of another wormhole token on the same **channel**. It has the following properties, editable in the righthand panel:
 - **Probability***
   - see the probability section of the note token documentation.
 - **Gate***
   - See the gate section of the note token documentation.
+- **Sync Channel I/O***
+  - When checked, input and output channel are the same. On by default.
+- **Channel***
+  - the channel to send and receive playheads on (when **Sync Channel I/O** is on)
+- **Send to Channel*** (only visible when **Sync Channel I/O** is off)
+  - The channel to send playheads to when **Sync Channel I/O** is off.
+  - You can create wormholes that can receive playheads, but can also be passed over safely, by setting **Send to Channel** to a channel not in use by any wormholes.
+- **Receive from Channel*** (only visible when **Sync Channel I/O** is off)
+  - The channel to receive playheads from when **Sync Channel I/O** is off.
+- **Send Behavior***
+  - Determines where to send playheads when more than one wormhole is available to receive on the same channel. Its options are:
+    - **Random**
+      - Chooses a wormhole (other than the one entered) at random.
+    - **Sequence**
+      - Chooses a wormhole (other than the one entered) in a sequence defined by the **Priority** property.
+- **Priority***
+  - When a wormhole token's **Send Behavior** is set to **Sequence**, and more than one wormhole is available to receive on the same channel, **Priority** determines which wormhole will receive sent playheads, with higher priority wormholes receiving first, then proceeding in sequence to lower priority wormholes.
 
 [1]: https://github.com/SongSing/acheron/blob/main/README.md
 [2]: https://github.com/SongSing/acheron/issues/new?assignees=&labels=bug&template=1-Bug_report.md
