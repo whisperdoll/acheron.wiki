@@ -22,6 +22,20 @@ Visit the main **GitHub page** for more information, or to contribute: **https:/
 
 **IMPORTANT**: If you don't see all of the tokens in the **Add Token** menu, please click on **Manage Tokens** in the bar at the bottom of the window and make sure the **token search paths** include **/tokens/** in the root of the current Acheron version's folder, and that all of the tokens are enabled.
 
+## Keyboard Shortcuts
+
+- **Open Composition** (Ctrl+O)
+- **Save Composition as** (Ctrl+S)
+- **Close** (Ctrl+W)
+- **Add Layer** (Ctrl+Shift+N)
+- **Toggle Full Screen** (F11)
+- **Toggle Left Column** (Ctrl+L)
+- **Toggle Inspector**(Right Column) (Ctrl+I)
+- **Toggle Multilayer Mode** (Ctrl+M)
+- **Switch Layer** (Ctrl+1 through Ctrl+0 (layers 1 through 10))
+- **Zoom In** (Ctrl++)
+- **Zoom Out** (Ctrl+-)
+
 ## Glossary
 
 The following is a list of terms used by Acheron and their definitions, including information on their properties when applicable:
@@ -34,14 +48,14 @@ At the top of the window. Contains the following items:
   - **Save Composition as** (Ctrl+S)
   - **Close** (Ctrl+W)
 - **Layer**
-  - **Add Layer** (Ctrl-Shift-N)
+  - **Add Layer** (Ctrl+Shift+N)
 - **View**
   - **Toggle Full Screen** (F11)
-  - **Toggle Left Column** (Ctrl-L)
+  - **Toggle Left Column** (Ctrl+L)
     - Show or hide the column on the left, containing the player and layer properties.
-  - **Toggle Inspector** (Ctrl-I)
+  - **Toggle Inspector** (Ctrl+I)
     - Show or hide the column on the right, containing individual token properties.
-  - **Toggle Multilayer Mode** (Ctrl-M)
+  - **Toggle Multilayer Mode** (Ctrl+M)
     - Allows you to view all layers at once. Note that you can still add and remove tokens in this mode.
 - **Help**
   - **Documentation**
