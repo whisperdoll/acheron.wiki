@@ -1,14 +1,14 @@
 # Acheron v1.1.3 Documentation
 
-Acheron is an Electron-based recreation of [Elysium](https://github.com/mmower/elysium), a probabilistic generative MIDI sequencer.
+Acheron is an Electron-based recreation of **[Elysium](https://github.com/mmower/elysium)**, a probabilistic generative MIDI sequencer.
 
-Demo video by [hellvalleyskytrees](https://twitter.com/hvst_music) here: https://www.youtube.com/watch?v=BkXd8Xn45_k
+Demo video by **[hellvalleyskytrees](https://twitter.com/hvst_music)** here: **https://www.youtube.com/watch?v=BkXd8Xn45_k**
 
-You can support the development of this software here: https://www.patreon.com/whisperdoll
+You can support the development of this software here: **https://www.patreon.com/whisperdoll**
 
 ## Setup
 
-Download the latest Acheron release here: https://github.com/SongSing/acheron/releases
+Download the latest Acheron release here: **https://github.com/SongSing/acheron/releases**
 
 The current version as of this writing is **1.1.3**
 
@@ -18,7 +18,7 @@ Please note that Acheron is a **MIDI sequencer**, and as such produces no sound 
 
 You'll need a **Digital Audio Workstation** (or other VST host/MIDI receiving application) and **MIDI loopback driver**, or a **MIDI interface** and a physical **MIDI device**.
 
-Visit the main **GitHub page** for more information, or to contribute: https://github.com/SongSing/acheron
+Visit the main **GitHub page** for more information, or to contribute: **https://github.com/SongSing/acheron**
 
 **IMPORTANT**: If you don't see all of the tokens in the **Add Token** menu, please click on **Manage Tokens** in the bar at the bottom of the window and make sure the **token search paths** include **/tokens/** in the root of the current Acheron version's folder, and that all of the tokens are enabled.
 
@@ -47,11 +47,11 @@ At the top of the window. Contains the following items:
   - **Documentation**
     - Links to this page
   - **Troubleshooting**
-    - Links to the troubleshooting section of [README.md][1] on the Acheron GitHub.
+    - Links to the troubleshooting section of **[README.md][1]** on the Acheron GitHub.
   - **Report a Bug**
-    - Links to the [Bug Report][2] page on the Acheron GitHub.
+    - Links to the **[Bug Report][2]** page on the Acheron GitHub.
   - **Credits**
-    - Links to the credits section of [README.md][1] on the Acheron GitHub.</p>
+    - Links to the credits section of **[README.md][1]** on the Acheron GitHub.</p>
 
 ### Composition
 An Acheron document.
@@ -75,9 +75,9 @@ These include:
 - **Toggle MultiLayer Mode** (Ctrl-M)
   - Allows you to view all layers at once. Note that you can still add and remove tokens in this mode.
 - **Report a Bug**
-  - Links to the [Bug Report][2] page on the Acheron GitHub.
+  - Links to the **[Bug Report][2]** page on the Acheron GitHub.
 - **Support on Patreon**
-  - Links to https://www.patreon.com/whisperdoll where you can support the development of this software.
+  - Links to **https://www.patreon.com/whisperdoll** where you can support the development of this software.
 
 ### Tick
 Time between beats, defined by the **player** or **layer** tempo.
@@ -155,7 +155,7 @@ You can remove tokens by clicking the **red x** at the top right of the panel of
 Pressing **delete** will remove all tokens from the selected hex.
 One way that Acheron differs from Elysium is that Acheron allows **multiple tokens of the same type on a single hex**.
 You may also **drag and drop** tokens from one location on the grid to another (hold shift while dragging to copy)
-Users can create their own tokens with json and javascript, for more information see the [custom token documentation][3]
+Users can create their own tokens with json and javascript, for more information see the **[custom token documentation][3]**
 
 ## Built in tokens
 Acheron currently comes with the following tokens:
