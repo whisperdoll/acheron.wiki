@@ -247,7 +247,7 @@ Deletes any playhead that enters its hex. It has the following properties, edita
   - See the gate section of the note token documentation.
 
 ### Wormhole token
-Transports any playhead that enters its hex to the location of another wormhole token on the same **channel**. It has the following properties, editable in the righthand panel:
+Transports any playhead that enters its hex to the location of another wormhole token on the same **channel**. Note that this works between layers. It has the following properties, editable in the righthand panel:
 - **Probability***
   - see the probability section of the note token documentation.
 - **Gate***
