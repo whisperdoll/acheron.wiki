@@ -213,3 +213,17 @@ Controls that inherit will essentially just be copies, with the option of co-opt
 
 Hex indexes start at 0, which represents the top-left hex (D#7), and ascend following column-order.
 E.g. 0=D#7, 1=G#6, 2=C#6, ..., 12=G7, 13=C7, 14=F6, ...
+
+### Token Format (via `getOtherTokenInstances()`)
+
+This helper functions returns an array of Token objects. These objects are of the following format:
+
+```json
+{
+    "hexIndex": <number>,
+    "layerIndex": <number>,
+    <controlKey>: <controlValue>
+}
+```
+
+`hexIndex` and `layerIndex` are fairly self-explanatory, but these objects also hold the values of the tokens' controls. For example, if your token has a `probability` control, the token objects will have a `probability` key with a value corresponding to that token's control value (e.g. `100`).
