@@ -139,15 +139,24 @@ function onStop(store, helpers)
 * `getControlValues()`
     * Returns a map-like object of the form `{ <controlKey>: <controlValue> }`.
     * Useful for retrieving all control values at once.
+* `getOtherTokenInstances()`
+    * Returns an array of other instances of the same token. This can be used to share information between instances of your token.
+    * See the errata section for the format of these tokens.
 * `spawnPlayhead(hexIndex:number, timeToLive:number, direction:number, offset:number = 0)`
     * Spawns a playhead on the given `hexIndex`. See the errata section for more information on hex indexes.
     * `offset` is optional and will default to `0` if not specified.
 * `getHexIndex()`
     * Returns the token's hex index.
+* `isMidiPlaying()`
+    * Returns whether or not a MIDI device is currently playing the note that corresponds with the hex the token is placed on.
 * `modifyPlayhead(playheadIndex:number, newPlayheadDef:playhead)`
     * Modifies a given playhead.
     * `playheadIndex` refers to the index of the playhead you want to modify in the function's `playheads` argument.
     * `newPlayheadDef` expects an object in the form of the playhead format described above. You can leave out any attributes you don't wish to modify.
+* `getPlayheadStore(playheadIndex:number)`
+    * Returns a freeform object similar to the token's own `store`, but for the given playhead.
+    * This can be directly modified to attach information to a playhead, which can be used by other instances of your token.
+    * It should be assumed that a playhead's store is *shared between token types*. It may be useful to prefix your attributes to avoid collision. This may change in the future.
 * `warpPlayhead(playheadIndex:number, newHexIndex:number)`
     * Moves a the given playhead to the `newHexIndex` on the next beat. See the errata section for more information on hex indexes.
 * `skipPlayhead(playheadIndex:number, direction:number, skipAmount:number)`
@@ -165,6 +174,12 @@ function onStop(store, helpers)
     * `withinBar` is optional and will default to `true` if not specified.
 * `getBarLength()`
     * Returns the bar length of the layer that the token is on.
+* `getLayerValue(key:string)`
+    * Returns the value of the layer control with the given key. These keys correspond to the layer inherit keys in the errata section, sans the `layer.` prefix. (e.g. `timeToLive`)
+* `getLayer()`
+    * Returns the zero-indexed number of the layer the token is on.
+* `getNumLayers()`
+    * Returns the number of layers in the composition.
 
 ## Errata
 
