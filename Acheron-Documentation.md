@@ -269,7 +269,7 @@ Transports any playhead that enters its hex to the location of another wormhole 
   - When a wormhole token's **Send Behavior** is set to **Sequence**, and more than one wormhole is available to receive on the same channel, **Priority** determines which wormhole will receive sent playheads, with higher priority wormholes receiving first, then proceeding in sequence to lower priority wormholes.
 
 ### Randomize token
-Randomizes the position, direction, and/or layer of any play head that enters its hex. It has the following properties, editable in the righthand panel:
+Randomizes the position, direction, and/or layer of any playhead that enters its hex. It has the following properties, editable in the righthand panel:
 - **Probability***
   - see the probability section of the note token documentation.
 - **Random Location***
@@ -279,7 +279,7 @@ Randomizes the position, direction, and/or layer of any play head that enters it
   - See the gate section of the note token documentation.
 
 ### Lifespan token
-Adds or subtracts from the lifespan of any play head that enters its hex.It has the following properties, editable in the righthand panel:
+Adds or subtracts from the lifespan of any playhead that enters its hex.It has the following properties, editable in the righthand panel:
 - **Probability***
   - See the probability section of the note token documentation.
 - **Amount***
@@ -288,7 +288,7 @@ Adds or subtracts from the lifespan of any play head that enters its hex.It has 
   - See the gate section of the note token documentation.
 
 ### Twist token
-Rotates the direction of any play head that enters its hex. Positive values rotate clockwise, negative values rotate counterclockwise.It has the following properties, editable in the righthand panel:
+Rotates the direction of any playhead that enters its hex. Positive values rotate clockwise, negative values rotate counterclockwise.It has the following properties, editable in the righthand panel:
 - **Probability***
   - See the probability section of the note token documentation.
 - **Twist Amount***
