@@ -1,4 +1,4 @@
-# Acheron v1.1.3 Documentation
+# Acheron v1.1.5 Documentation
 
 Acheron is an Electron-based recreation of **[Elysium](https://github.com/mmower/elysium)**, a probabilistic generative MIDI sequencer.
 
