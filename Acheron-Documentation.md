@@ -203,7 +203,7 @@ Emits playheads in the chosen direction. It has the following properties, editab
 - **Trigger Mode***
   - When set to **beat**,  playheads are emitted at the beginning of each period defined by the **pulse every** property. This is the default.
   - When set to **impact**, playheads are emitted when a playhead enters the hex containing the token.
-  - When set to **MIDI**, playheads are emitted when the user plays the midi note corresponding to the hex containing the token. This is not implemented yet.
+  - When set to **MIDI**, playheads are emitted when the user plays the midi note corresponding to the hex containing the token.
 - **Probability***
   - See the probability section of the note token documentation.
 - **Direction***
