@@ -10,7 +10,7 @@ You can support the development of this software here: **https://www.patreon.com
 
 Download the latest Acheron release here: **https://github.com/SongSing/acheron/releases**
 
-The current version as of this writing is **1.1.3**
+The current version as of this writing is **1.1.5**
 
 Extract the zip file and run **Acheron.exe**.
 
@@ -197,8 +197,6 @@ Plays the midi note of the hex it is located on when entered by a playhead. It h
         - **Emphasis***^
           - Overrides velocity on the first beat of each bar.
         - **Note Length***^ (in seconds)
-        - **Ghost Beats***
-          - Not implemented yet
 
 ### Generate token
 Emits playheads in the chosen direction. It has the following properties, editable in the righthand panel:
@@ -269,6 +267,34 @@ Transports any playhead that enters its hex to the location of another wormhole 
       - Chooses a wormhole (other than the one entered) in a sequence defined by the **Priority** property.
 - **Priority***
   - When a wormhole token's **Send Behavior** is set to **Sequence**, and more than one wormhole is available to receive on the same channel, **Priority** determines which wormhole will receive sent playheads, with higher priority wormholes receiving first, then proceeding in sequence to lower priority wormholes.
+
+### Randomize token
+Randomizes the position, direction, and/or layer of any play head that enters its hex. It has the following properties, editable in the righthand panel:
+- **Probability***
+  - see the probability section of the note token documentation.
+- **Random Location***
+- **Random Direction***
+- **Random Layer***
+- **Gate***
+  - See the gate section of the note token documentation.
+
+### Lifespan token
+Adds or subtracts from the lifespan of any play head that enters its hex.It has the following properties, editable in the righthand panel:
+- **Probability***
+  - See the probability section of the note token documentation.
+- **Amount***
+  -Number of beats to add to or subtract from lifespan.
+- **Gate***
+  - See the gate section of the note token documentation.
+
+### Twist token
+Rotates the direction of any play head that enters its hex. Positive values rotate clockwise, negative values rotate counterclockwise.It has the following properties, editable in the righthand panel:
+- **Probability***
+  - See the probability section of the note token documentation.
+- **Twist Amount***
+  -Number of steps to rotate.
+- **Gate***
+  - See the gate section of the note token documentation.
 
 [1]: https://github.com/SongSing/acheron/blob/main/README.md
 [2]: https://github.com/SongSing/acheron/issues/new?assignees=&labels=bug&template=1-Bug_report.md
