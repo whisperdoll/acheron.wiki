@@ -16,7 +16,7 @@ Extract the zip file and run **Acheron.exe**.
 
 Please note that Acheron is a **MIDI sequencer**, and as such produces no sound on its own.
 
-You'll need a **Digital Audio Workstation** (or other VST host/MIDI receiving application) and **MIDI loopback driver**, or a **MIDI interface** and a physical **MIDI device**.
+You'll need a **Digital Audio Workstation** (or other VST host/MIDI receiving application) and **MIDI loopback driver** (such as [loopbe](https://www.nerds.de/en/loopbe1.html) or [loopmidi](https://www.tobias-erichsen.de/software/loopmidi.html)), or a **MIDI interface** and a physical **MIDI device**.
 
 Visit the main **GitHub page** for more information, or to contribute: **https://github.com/SongSing/acheron**
 
