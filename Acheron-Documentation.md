@@ -181,22 +181,22 @@ Plays the midi note of the hex it is located on when entered by a playhead. It h
 - **Triad***
   - Plays the selected three note chord (relative to the token's hex) instead of a single note.
     - One of the advantages of the harmonic table layout is that these simple clusters form common chords, the shapes of which are the same in any key.
-  - **Transpose***
-  - **Gate**:
-      - Controls whether a token runs or is ignored in a deterministic manner.
-      - Each time a token is entered by a playhead, the token's internal gate sequence is advanced by one. When the gate sequence reaches the end, it loops.
-        - **Gate Off***
-          - Number of times to ignore token. Runs first by default.
-        - **Gate On***
-          - Number of times to run token. Runs after gate off by default.
-        - **Gate Offset***
-          - Offsets the gate sequence.
-          - For example, if you set gate off to four, gate on to four, and gate offset to two, you get the sequence ( off, off, on, on, on, on, off, off )
-        - **Velocity***^
-          - MIDI note velocity. Usually controls the volume of notes.
-        - **Emphasis***^
-          - Overrides velocity on the first beat of each bar.
-        - **Note Length***^ (in seconds)
+- **Transpose***
+- **Gate**:
+    - Controls whether a token runs or is ignored in a deterministic manner.
+    - Each time a token is entered by a playhead, the token's internal gate sequence is advanced by one. When the gate sequence reaches the end, it loops.
+      - **Gate Off***
+        - Number of times to ignore token. Runs first by default.
+      - **Gate On***
+        - Number of times to run token. Runs after gate off by default.
+      - **Gate Offset***
+        - Offsets the gate sequence.
+        - For example, if you set gate off to four, gate on to four, and gate offset to two, you get the sequence ( off, off, on, on, on, on, off, off )
+    - **Velocity***^
+      - MIDI note velocity. Usually controls the volume of notes.
+    - **Emphasis***^
+      - Overrides velocity on the first beat of each bar.
+    - **Note Length***^ (in ticks or seconds)
 
 ### Generate token
 Emits playheads in the chosen direction. It has the following properties, editable in the righthand panel:
