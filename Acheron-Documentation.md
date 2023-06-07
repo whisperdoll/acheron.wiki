@@ -283,7 +283,7 @@ Adds or subtracts from the lifespan of any playhead that enters its hex.It has t
 - **Probability***
   - See the probability section of the note token documentation.
 - **Amount***
-  -Number of beats to add to or subtract from lifespan.
+  - Number of beats to add to or subtract from lifespan.
 - **Gate***
   - See the gate section of the note token documentation.
 
