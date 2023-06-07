@@ -292,7 +292,7 @@ Rotates the direction of any playhead that enters its hex. Positive values rotat
 - **Probability***
   - See the probability section of the note token documentation.
 - **Twist Amount***
-  -Number of steps to rotate.
+  - Number of steps to rotate.
 - **Gate***
   - See the gate section of the note token documentation.
 
