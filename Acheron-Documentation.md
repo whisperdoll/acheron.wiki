@@ -279,7 +279,7 @@ Randomizes the position, direction, and/or layer of any playhead that enters its
   - See the gate section of the note token documentation.
 
 ### Lifespan token
-Adds or subtracts from the lifespan of any playhead that enters its hex.It has the following properties, editable in the righthand panel:
+Adds or subtracts from the lifespan of any playhead that enters its hex. It has the following properties, editable in the righthand panel:
 - **Probability***
   - See the probability section of the note token documentation.
 - **Amount***
@@ -288,7 +288,7 @@ Adds or subtracts from the lifespan of any playhead that enters its hex.It has t
   - See the gate section of the note token documentation.
 
 ### Twist token
-Rotates the direction of any playhead that enters its hex. Positive values rotate clockwise, negative values rotate counterclockwise.It has the following properties, editable in the righthand panel:
+Rotates the direction of any playhead that enters its hex. Positive values rotate clockwise, negative values rotate counterclockwise. It has the following properties, editable in the righthand panel:
 - **Probability***
   - See the probability section of the note token documentation.
 - **Twist Amount***
