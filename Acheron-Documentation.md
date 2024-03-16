@@ -10,7 +10,7 @@ You can support the development of this software here: **https://www.patreon.com
 
 Download the latest Acheron release here: **https://github.com/SongSing/acheron/releases**
 
-The current version as of this writing is **1.1.5.1**
+The current version as of this writing is **1.1.6**
 
 Please note that Acheron is a **MIDI sequencer**, and as such produces no sound on its own.
 
