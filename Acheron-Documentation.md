@@ -1,4 +1,4 @@
-# Acheron v1.1.9 Documentation
+# Acheron v1.2.0 Documentation
 
 Acheron is an Electron-based recreation of **[Elysium](https://github.com/mmower/elysium)**, a probabilistic generative MIDI sequencer based on the [**harmonic table**](https://en.wikipedia.org/wiki/Harmonic_table_note_layout) note layout.
 
@@ -10,7 +10,7 @@ You can support the development of this software here: **https://www.patreon.com
 
 Download the latest Acheron release here: https://github.com/whisperdoll/acheron/releases
 
-The current version as of this writing is **1.1.9**
+The current version as of this writing is **1.2.0**
 
 
 **Please note that Acheron is a MIDI sequencer, and as such produces no sound on its own.**
@@ -70,7 +70,7 @@ At the top of the window. Contains the following items:
 - **View**
   - **Toggle Full Screen** (F11)
   - **Toggle Left Column** (Ctrl+L)
-    - Show or hide the column on the left, containing the player and layer properties.
+    - Show or hide the column on the left, containing the global and layer properties.
   - **Toggle Inspector** (Ctrl+I)
     - Show or hide the column on the right, containing individual token properties.
   - **Toggle Multilayer Mode** (Ctrl+M)
@@ -112,7 +112,7 @@ These include:
   - Links to **https://www.patreon.com/whisperdoll** where you can support the development of this software.
 
 ### Tick
-Time between beats, defined by the **player** or **layer** tempo.
+Time between beats, defined by the **global** or **layer** tempo.
 
 ### Hex
 One of the 204 hexagonal cells in the grid at the center of the window, each corresponding to a musical note on the **[harmonic table](https://en.wikipedia.org/wiki/Harmonic_table_note_layout)**
@@ -132,14 +132,18 @@ When a property's **control mode** is set to **LFO**, a button appears under the
   - The time spent every cycle at the maximum value
 ### Properties
 Properties are located in the panels on the left and right sides of the window.
-- The lefthand panel contains **global (player tab)** and **layer specific (layer tab)** properties.
+- The lefthand panel contains **global** and **layer specific** properties.
 - The righthand panel contains properties relating to **individual tokens**.
 To change the **control mode** of a property, use the menu immediately to the right of the property name.
 - Properties followed by a * in this document can be controlled by **LFOs**.
-- Properties followed by a ^ in this document can be **inherited** from the **player** or **layer** settings, and usually are by default.
+- Properties followed by a ^ in this document can be **inherited** from the **global** or **layer** settings, and usually are by default.
 
-### Player
-The player tab in the lefthand panel defines global settings for the composition. It has the following user editable properties:
+### Global
+The global tab in the lefthand panel defines global settings for the composition. It has the following user editable properties:
+
+- **Layer settings**
+  - **Key***
+    - When a key is selected, the notes in that key are highlighted, and note tokens not in the selected key won't play.
 - **Note settings**
   - **Transpose***
   - **Tempo*** (in beats per minute)
@@ -165,13 +169,11 @@ The player tab in the lefthand panel defines global settings for the composition
 Each layer is its own separate hex grid.
 Layers can be used to play multiple instruments, at multiple tempos, or simply to create melodies that don't interact with each other.
 The layer controls are located at the top center of the window, from here you can select, create, delete, and rename layers.
-The layer tab in the lefthand panel controls the settings of the currently selected layer. It contains all of the same properties as the player tab (inherited from the player tab by default) as well as the following:
+The layer tab in the lefthand panel controls the settings of the currently selected layer. It contains all of the same properties as the global tab (inherited from the global tab by default) as well as the following:
     
 - **Enabled***
   - enable or disable the layer
 - **MIDI channel*** (1-16)
-- **Key***
-  - When a key is selected, the notes in that key are highlighted, and note tokens not in the selected key won't play
 
 ### Playhead
 A red hex that moves across the grid, one hex at a time, each tick.
