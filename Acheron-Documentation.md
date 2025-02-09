@@ -2,7 +2,7 @@
 
 Acheron is an Electron-based recreation of **[Elysium](https://github.com/mmower/elysium)**, a probabilistic generative MIDI sequencer based on the [**harmonic table**](https://en.wikipedia.org/wiki/Harmonic_table_note_layout) note layout.
 
-Demo/tutorial video by [**hellvalleyskytrees**](https://twitter.com/hvst_music) here: **https://youtu.be/y59SFoR82PU**
+Tutorial video by [**hellvalleyskytrees**](https://bsky.app/profile/hellvalleyskytrees.bsky.social) here: **https://www.youtube.com/watch?v=We5PVgwhN7g**
 
 You can support the development of this software here: **https://www.patreon.com/whisperdoll**
 
