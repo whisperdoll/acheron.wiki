@@ -1,4 +1,4 @@
-# Acheron v1.2.1 Documentation
+# Acheron v1.2.2 Documentation
 
 Acheron is an Electron-based recreation of **[Elysium](https://github.com/mmower/elysium)**, a probabilistic generative MIDI sequencer based on the [**harmonic table**](https://en.wikipedia.org/wiki/Harmonic_table_note_layout) note layout.
 
@@ -10,7 +10,7 @@ You can support the development of this software here: **https://www.patreon.com
 
 Download the latest Acheron release here: https://github.com/whisperdoll/acheron/releases
 
-The current version as of this writing is **1.2.1**
+The current version as of this writing is **1.2.2**
 
 
 **Please note that Acheron is a MIDI sequencer, and as such produces no sound on its own.**
@@ -170,9 +170,7 @@ Each layer is its own separate hex grid.
 Layers can be used to play multiple instruments, at multiple tempos, or simply to create melodies that don't interact with each other.
 The layer controls are located at the top center of the window, from here you can select, create, delete, and rename layers.
 The layer tab in the lefthand panel controls the settings of the currently selected layer. It contains all of the same properties as the global tab (inherited from the global tab by default) as well as the following:
-    
-- **Enabled***
-  - enable or disable the layer
+
 - **MIDI channel*** (1-16)
 
 ### Playhead
