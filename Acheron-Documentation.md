@@ -1,4 +1,4 @@
-# Acheron v1.2.2 Documentation
+# Acheron v1.2.3 Documentation
 
 Acheron is an Electron-based recreation of **[Elysium](https://github.com/mmower/elysium)**, a probabilistic generative MIDI sequencer based on the [**harmonic table**](https://en.wikipedia.org/wiki/Harmonic_table_note_layout) note layout.
 
@@ -10,7 +10,7 @@ You can support the development of this software here: **https://www.patreon.com
 
 Download the latest Acheron release here: https://github.com/whisperdoll/acheron/releases
 
-The current version as of this writing is **1.2.2**
+The current version as of this writing is **1.2.3**
 
 
 **Please note that Acheron is a MIDI sequencer, and as such produces no sound on its own.**
@@ -121,7 +121,7 @@ One of the 204 hexagonal cells in the grid at the center of the window, each cor
 Low frequency oscillator. Can be used to control most properties, by selecting 'LFO' in the **control mode** menu next to the propery name.
 When a property's **control mode** is set to **LFO**, a button appears under the property, allowing you to edit the properties of the LFO. These include:
 - **LFO Type**
-  - Can be set to **Sin**, **Square**, **Random**, **Sequence**, or **Sawtooth**
+  - Can be set to **Sin**, **Square**, **Random**, **Triangle**, **Sequence**, **Sawtooth** or **Reverse Sawtooth**
 - **Minimum Value**
 - **Maximum Value**
 - **Period**
