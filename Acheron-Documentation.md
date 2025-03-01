@@ -1,8 +1,7 @@
-# Acheron v1.2.3 Documentation
+# Acheron v1.2.4 Documentation
 
 Acheron is an Electron-based recreation of **[Elysium](https://github.com/mmower/elysium)**, a probabilistic generative MIDI sequencer based on the [**harmonic table**](https://en.wikipedia.org/wiki/Harmonic_table_note_layout) note layout.
-
-Tutorial video by [**hellvalleyskytrees**](https://bsky.app/profile/hellvalleyskytrees.bsky.social) here: **https://www.youtube.com/watch?v=We5PVgwhN7g**
+- Video Tutorial by [**hellvalleyskytrees**](https://bsky.app/profile/hellvalleyskytrees.bsky.social) (for a previous version with a few differences, but should still be helpful) here: **https://www.youtube.com/watch?v=We5PVgwhN7g**
 
 You can support the development of this software here: **https://www.patreon.com/whisperdoll**
 
@@ -10,7 +9,7 @@ You can support the development of this software here: **https://www.patreon.com
 
 Download the latest Acheron release here: https://github.com/whisperdoll/acheron/releases
 
-The current version as of this writing is **1.2.3**
+The current version as of this writing is **1.2.4**
 
 
 **Please note that Acheron is a MIDI sequencer, and as such produces no sound on its own.**
@@ -27,6 +26,7 @@ To use Acheron without a physical MIDI device (e.g. with a DAW or other software
 - Download and install/extract the version appropriate for your system, then run Acheron.exe/.app.
 - Select Settings (at the bottom of the window.)
 - Under MIDI Outputs select the virtual MIDI port you just created with loopMIDI or the IAC Driver
+- If using a MIDI controller for input, Under MIDI Inputs select the controller(s) you wish to use.
 - Make sure "loopMIDI port" (on Windows) or "IAC driver" (on Mac) is enabled as an input in your DAW (if applicable.)
 
 Optional: 
@@ -98,6 +98,8 @@ These include:
     - **MIDI outputs**
         - Here you can select which output(s) you want Acheron to send MIDI data to.
         - If you want to use Acheron with your DAW of choice rather than a hardware device, you'll need a **MIDI loopback driver** such as **[loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html)**
+    - **MIDI inputs**
+        - Here you can select which input(s) you want Acheron to listen to incoming MIDI data from.
 - **Manage Tokens**
   - This is where you can add and enable/disable token types. Tokens must be enabled here to add them to a composition.
   - If you don't see all of the tokens in the Manage Tokens window, please make sure the **token search paths** include **/tokens/** in the root of the most recent Acheron version's folder.
@@ -117,11 +119,11 @@ Time between beats, defined by the **global** or **layer** tempo.
 ### Hex
 One of the 204 hexagonal cells in the grid at the center of the window, each corresponding to a musical note on the **[harmonic table](https://en.wikipedia.org/wiki/Harmonic_table_note_layout)**
 
-### LFO
-Low frequency oscillator. Can be used to control most properties, by selecting 'LFO' in the **control mode** menu next to the propery name.
-When a property's **control mode** is set to **LFO**, a button appears under the property, allowing you to edit the properties of the LFO. These include:
-- **LFO Type**
-  - Can be set to **Sin**, **Square**, **Random**, **Triangle**, **Sequence**, **Sawtooth** or **Reverse Sawtooth**
+### Modulator
+A Low frequency oscillator or MIDI controller. Can be used to control most properties, by selecting 'Modulate' in the **control mode** menu next to the property name.
+When a property's **control mode** is set to **Modulate**, a button appears under the property, allowing you to edit the properties of the LFO or MIDI CC. These include:
+- **Modulator Type**
+  - Can be set to **Sin**, **Square**, **Random**, **Triangle**, **Sequence**, **Sawtooth**, **Reverse Sawtooth** or **Midi Control**
 - **Minimum Value**
 - **Maximum Value**
 - **Period**
@@ -130,6 +132,8 @@ When a property's **control mode** is set to **LFO**, a button appears under the
   - The time spent every cycle at the minimum value
 - **High Period** (Square only)
   - The time spent every cycle at the maximum value
+- **MIDI CC**
+    - The number of the MIDI control change to assign to this property.
 ### Properties
 Properties are located in the panels on the left and right sides of the window.
 - The lefthand panel contains **global** and **layer specific** properties.
@@ -137,6 +141,7 @@ Properties are located in the panels on the left and right sides of the window.
 To change the **control mode** of a property, use the menu immediately to the right of the property name.
 - Properties followed by a * in this document can be controlled by **LFOs**.
 - Properties followed by a ^ in this document can be **inherited** from the **global** or **layer** settings, and usually are by default.
+    - They can also be set to **Add** or **Multiply**. this adds or multiplies the **fixed** value of a property by its **inherited** value.
 
 ### Global
 The global tab in the lefthand panel defines global settings for the composition. It has the following user editable properties:
