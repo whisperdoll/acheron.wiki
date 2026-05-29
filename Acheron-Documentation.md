@@ -113,7 +113,7 @@ The following **Modchain Items** are present by default, and cannot be added or 
 
 The remaining **Modchain Items** must be added manually, using the buttons at the bottom left of the **Modchain Editor** subwindow:
 - **LFO**
-   - A [Low Frequency Oscillator](https://en.wikipedia.org/wiki/Low-frequency_oscillation) to add movement to properties
+  - A [Low Frequency Oscillator](https://en.wikipedia.org/wiki/Low-frequency_oscillation) to add movement to properties
     - **Type**
       - Can be set to **Sine**, **Square**, **Random**, **Triangle**, **Sawtooth**, or **Reverse Sawtooth**
     - **Minimum Value**
