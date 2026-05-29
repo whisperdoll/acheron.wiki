@@ -191,7 +191,7 @@ Playheads are emitted by **generator tokens**.
 A midi note plays when a playhead enters a hex containing a **note token**.
 
 Playheads have a **direction** and a **lifespan** (number of ticks before deletion)
-- These properties are not directly editable by the user. instead, they are manipulated by placing **tokens**.
+- These properties are not directly editable by the user. Instead, they are manipulated by placing **tokens**.
 
 ### Tokens
 Tokens create and manipulate playheads.
