@@ -15,16 +15,14 @@ You'll need a [Digital Audio Workstation](https://en.wikipedia.org/wiki/Digital_
 
 To use Acheron without a physical MIDI device (e.g. with a DAW or other software):
 
-- Recent Windows 11 with built-in MIDI Settings app:
-    - (???)
-- Windows (pre "MIDI Settings"):
+- Windows:
     - First, download and install Tobias Erichsen's [loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html)
     - Use loopMIDI to create a virtual MIDI port (click the plus button at the bottom left of the window.)
 - Mac:
     - Set up the [IAC driver](https://support.apple.com/guide/audio-midi-setup/transfer-midi-information-between-apps-ams1013/mac) in Audio/Midi Settings
 - Start [Acheron](https://www.whisperdoll.love/acheron/).
 - Select Settings (at the bottom of the window.)
-- Under MIDI Outputs select the virtual MIDI port you just created with MIDI Settings, loopMIDI, or the IAC Driver
+- Under MIDI Outputs select the virtual MIDI port you just created with loopMIDI, or the IAC Driver.
 - If using a MIDI controller for input, Under MIDI Inputs select the controller(s) you wish to use.
 - Make sure your newly created virtual MIDI port is enabled as an input in your DAW (or other MIDI receiving app or device).
 
