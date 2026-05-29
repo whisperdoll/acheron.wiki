@@ -94,7 +94,7 @@ Properties are located in the panels on the left and right sides of the window.
 - Properties followed by a ^ in this document can be **inherited** from the **global** or **layer** settings, and usually are by default.
 
 ### Modchains
-The circular button next to each property is the **Edit Modchain** button. Clicking this opens a new subwindow in the bottom portion of Acheron, a node and wire based system for modulation and control of the that specific property.
+The circular button next to each property is the **Edit Modchain** button. Clicking this opens a new subwindow in the bottom portion of Acheron, a node and wire based system for modulation and control of the selected property.
 
 - Connect **Modchain Items** together with **wires** to modify the selected property's value.
 - **To disconnect a wire** drag from the start of the wire to the destination, as if plugging it in again.
