@@ -97,6 +97,7 @@ Properties are located in the panels on the left and right sides of the window.
 The circular button next to each property is the **Edit Modchain** button. Clicking this opens a new subwindow in the bottom portion of Acheron, a node and wire based system for modulation and control of the selected property.
 
 - Connect **Modchain Items** together with **wires** to modify the selected property's value.
+- To **add a wire**, drag from one of the **diamond shaped** outputs to one of the **circular** inputs, or the Output Node
 - **To disconnect a wire** drag from the start of the wire to the destination, as if plugging it in again.
 - To close the **Modchain Editor**, click the **"x"** button in the top right corner of the subwindow.
 - Modchains can be as simple or complex as you like.
@@ -106,14 +107,14 @@ The following **Modchain Items** are present by default, and cannot be added or 
 - **Fixed Value**
   - A single value that doesn't change (unless you change it). If this is connected directly to the **Output Node**, the value can be modified in the sidebar without opening the **Modchain Editor**.
 - **Inherited Value**
-  - The value of the same property, but one level higher. For example, the "Pulse Every" property of a Generate token inherits its value from the same property of the **Layer** it's on, which in turn inherits from the **Global** version of the proerty.
+  - The value of the same property, but one level higher. For example, the "Pulse Every" property of a Generate token inherits its value from the same property of the **Layer** it's on, which in turn inherits from the **Global** version of the property.
 - **Output Node**
-  - The large white "arrow in a box" icon on the right side of the Modchain subwindow. Attach a wire from a **Modchain Item** to this to set the value of the property being edited to the result of the selected output.
+  - The large white "arrow in a box" icon on the right side of the Modchain subwindow. Attach a wire from a **Modchain Item** to this to set the value of the selected property.
   
 
 The remaining **Modchain Items** must be added manually, using the buttons at the bottom left of the **Modchain Editor** subwindow:
 - **LFO**
-  - A [Low Frequency Oscillator](https://en.wikipedia.org/wiki/Low-frequency_oscillation) to add movement to properties
+  - A [Low Frequency Oscillator](https://en.wikipedia.org/wiki/Low-frequency_oscillation) to add movement to properties. It has the following properties:
     - **Type**
       - Can be set to **Sine**, **Square**, **Random**, **Triangle**, **Sawtooth**, or **Reverse Sawtooth**
     - **Minimum Value**
