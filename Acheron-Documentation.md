@@ -67,7 +67,7 @@ These include:
 - **Settings**, including:
     - **Show confirmation prompts when removing things**
     - **Hilite matching notes on selection**
-	- Colors in all hexes of the same note (in any octave) as the selected hex. 
+       - Colors all hexes of the same note (in any octave) as the selected hex. 
     - **MIDI outputs**
         - Here you can select which output(s) you want Acheron to send MIDI data to.
         - If you want to use Acheron with your DAW of choice rather than a hardware device, you'll need a **MIDI loopback driver** such as **[loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html)**
