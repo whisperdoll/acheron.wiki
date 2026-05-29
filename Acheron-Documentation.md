@@ -1,154 +1,156 @@
-# Acheron v1.2.4 Documentation
+# Acheron v2.0 Documentation
 
-Acheron is an Electron-based recreation of **[Elysium](https://github.com/mmower/elysium)**, a probabilistic generative MIDI sequencer based on the [**harmonic table**](https://en.wikipedia.org/wiki/Harmonic_table_note_layout) note layout.
-- Video Tutorial by [**hellvalleyskytrees**](https://bsky.app/profile/hellvalleyskytrees.bsky.social) (for a previous version with a few differences, but should still be helpful) here: **https://www.youtube.com/watch?v=We5PVgwhN7g**
+[**Acheron**](https://www.whisperdoll.love/acheron/) is a loose web-based recreation of **[Elysium](https://github.com/mmower/elysium)**, part of a a small, unique family of MIDI sequencers based on a hexagonal grid of notes called the [**Harmonic Table**](https://en.wikipedia.org/wiki/Harmonic_table_note_layout).
+
+The cross-platform web version of Acheron can be found [Here](https://www.whisperdoll.love/acheron/).
+
+There is also a stand-alone Windows version [Here](https://github.com/whisperdoll/acheron/releases) for use without an internet connection.
 
 You can support the development of this software here: **https://www.patreon.com/whisperdoll**
 
-## Setup
+### **Please note that Acheron is a MIDI sequencer, and as such produces no sound on its own.**
 
-Download the latest Acheron release here: https://github.com/whisperdoll/acheron/releases
-
-The current version as of this writing is **1.2.4**
-
-
-**Please note that Acheron is a MIDI sequencer, and as such produces no sound on its own.**
-
-You'll need a Digital Audio Workstation (or other VST host/MIDI receiving application) and MIDI loopback driver (such as [loopmidi](https://www.tobias-erichsen.de/software/loopmidi.html) on Windows, or the built-in [IAC driver](https://support.apple.com/guide/audio-midi-setup/transfer-midi-information-between-apps-ams1013/mac) in the Audio/Midi Settings on Mac), or a MIDI interface and a physical MIDI device.
+You'll need a [Digital Audio Workstation](https://en.wikipedia.org/wiki/Digital_audio_workstation) (or other VST host/MIDI receiving application) and MIDI loopback driver (such as [loopmidi](https://www.tobias-erichsen.de/software/loopmidi.html) on Windows, or the built-in [IAC driver](https://support.apple.com/guide/audio-midi-setup/transfer-midi-information-between-apps-ams1013/mac) in the Audio/Midi Settings on Mac), or a MIDI interface and a physical MIDI device.
 
 To use Acheron without a physical MIDI device (e.g. with a DAW or other software):
 
-- Windows:
+- Recent Windows 11 with built-in MIDI Settings app:
+    - (???)
+- Windows (pre "MIDI Settings"):
     - First, download and install Tobias Erichsen's [loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html)
     - Use loopMIDI to create a virtual MIDI port (click the plus button at the bottom left of the window.)
 - Mac:
     - Set up the [IAC driver](https://support.apple.com/guide/audio-midi-setup/transfer-midi-information-between-apps-ams1013/mac) in Audio/Midi Settings
-- Download and install/extract the version appropriate for your system, then run Acheron.exe/.app.
+- Start [Acheron](https://www.whisperdoll.love/acheron/).
 - Select Settings (at the bottom of the window.)
-- Under MIDI Outputs select the virtual MIDI port you just created with loopMIDI or the IAC Driver
+- Under MIDI Outputs select the virtual MIDI port you just created with MIDI Settings, loopMIDI, or the IAC Driver
 - If using a MIDI controller for input, Under MIDI Inputs select the controller(s) you wish to use.
-- Make sure "loopMIDI port" (on Windows) or "IAC driver" (on Mac) is enabled as an input in your DAW (if applicable.)
-
-Optional: 
-
-- If you don't have a DAW, try [onlinesequencer.net](https://onlinesequencer.net/) which runs in the browser & requires no setup for use with Acheron.
-   * Onlinesequencer's record button is on the bottom left of the page, while the save button is near the top middle. the arrow next to the save button allows exporting MIDI or WAV files.
-- Acheron now includes several example files, demonstrating various features. These are in the examples folder.
-
+- Make sure your newly created virtual MIDI port is enabled as an input in your DAW (or other MIDI receiving app or device).
 
 Visit the main **GitHub page** for more information, or to contribute: **https://github.com/whisperdoll/acheron**
 
-**IMPORTANT**: If you don't see all of the tokens in the **Add Token** menu, please click on **Manage Tokens** in the bar at the bottom of the window and make sure the **token search paths** include **/tokens/** in the root of the current Acheron version's folder, and that all of the tokens are enabled.
-
 ## Keyboard Shortcuts
 
-- **Open Composition** (Ctrl+O)
-- **Save Composition as** (Ctrl+S)
-- **Close** (Ctrl+W)
 - **Add Layer** (Ctrl+Shift+N)
-- **Toggle Full Screen** (F11)
 - **Toggle Left Column** (Ctrl+L)
 - **Toggle Inspector**(Right Column) (Ctrl+I)
 - **Toggle Multilayer Mode** (Ctrl+M)
-- **Switch Layer** (Ctrl+1 through Ctrl+0 (layers 1 through 10))
+- **Switch Layer** (Ctrl+1 through Ctrl+9, and Ctrl+0) (layers 1 through 10)
 - **Zoom In** (Ctrl++)
 - **Zoom Out** (Ctrl+-)
+- **Toggle Performance Mode** (Alt (hold))
 
 ## Glossary
 
 The following is a list of terms used by Acheron and their definitions, including information on their properties when applicable:
 
-### Menu Bar
-
-At the top of the window. Contains the following items:
-- **File**
-  - **Open Composition** (Ctrl+O)
-  - **Save Composition as** (Ctrl+S)
-  - **Close** (Ctrl+W)
-- **Layer**
-  - **Add Layer** (Ctrl+Shift+N)
-- **View**
-  - **Toggle Full Screen** (F11)
-  - **Toggle Left Column** (Ctrl+L)
-    - Show or hide the column on the left, containing the global and layer properties.
-  - **Toggle Inspector** (Ctrl+I)
-    - Show or hide the column on the right, containing individual token properties.
-  - **Toggle Multilayer Mode** (Ctrl+M)
-    - Allows you to view all layers at once. Note that you can still add and remove tokens in this mode.
-- **Help**
-  - **Documentation**
-    - Links to this page
-  - **Troubleshooting**
-    - Links to the troubleshooting section of **[README.md][1]** on the Acheron GitHub.
-  - **Report a Bug**
-    - Links to the **[Bug Report][2]** page on the Acheron GitHub.
-  - **Credits**
-    - Links to the credits section of **[README.md][1]** on the Acheron GitHub.</p>
-
 ### Composition
 An Acheron document.
-Options that apply to the whole composition (or all compositions) are located in the bar at the bottom center of the window.
+
+Options that apply to the whole composition (or all compositions) are located in the resizable bar at the bottom center of the window.
+
 These include:
-- **Play/Pause** (or press enter)
+- **Save Composition**
+- **Load Composition**
+- **Play/Pause** (or press Ctrl-Enter)
+- **Touch Mode**
+  - Switch between **Edit Mode** and **Perform Mode**. (**Generate Mode** is not implemented yet)
+    - In **Edit Mode**, long touch or right-click to place or modify tokens on a hex.
+      - Drag and drop to move or copy tokens from a hex.
+      - Hold Alt to momentarily toggle **Perform Mode**.
+    - In **Perform Mode** touch or click and hold to play a note. This supports multitouch.
+- **Change Grid Size**
+  - Change the number of rows and columns in the hex-grid.
+- **Toggle MultiLayer Mode** (Ctrl-M)
+  - Allows you to view all layers at once. Note that you can manipulate tokens and use perform mode while viewing multiple layers.
+- **Wrap playheads**
+  - When wrap playheads is on, playheads that exit any side of the grid will appear on the opposite side.
 - **Settings**, including:
-    - **Play notes on click**
-    - **Wrap playheads**
-        - When wrap playheads is on, playheads that exit any side of the grid will appear on the opposite side.
     - **Show confirmation prompts when removing things**
+    - **Hilite matching notes on selection**
+	- Colors in all hexes of the same note (in any octave) as the selected hex. 
     - **MIDI outputs**
         - Here you can select which output(s) you want Acheron to send MIDI data to.
         - If you want to use Acheron with your DAW of choice rather than a hardware device, you'll need a **MIDI loopback driver** such as **[loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html)**
     - **MIDI inputs**
         - Here you can select which input(s) you want Acheron to listen to incoming MIDI data from.
-- **Manage Tokens**
-  - This is where you can add and enable/disable token types. Tokens must be enabled here to add them to a composition.
-  - If you don't see all of the tokens in the Manage Tokens window, please make sure the **token search paths** include **/tokens/** in the root of the most recent Acheron version's folder.
-  - Optionally you may choose a **keyboard shortcut** for each token type.
-- **Show/Hide inspector** (Ctrl-I)
-  - Toggles visibility of the column on the right, containing individual token properties.
-- **Toggle MultiLayer Mode** (Ctrl-M)
-  - Allows you to view all layers at once. Note that you can still add and remove tokens in this mode.
 - **Report a Bug**
-  - Links to the **[Bug Report][2]** page on the Acheron GitHub.
+  - Links to the **[Bug Report][1]** page on the Acheron GitHub.
 - **Support on Patreon**
   - Links to **https://www.patreon.com/whisperdoll** where you can support the development of this software.
+- **Help**
+  - Links to here.
 
 ### Tick
 Time between beats, defined by the **global** or **layer** tempo.
 
 ### Hex
-One of the 204 hexagonal cells in the grid at the center of the window, each corresponding to a musical note on the **[harmonic table](https://en.wikipedia.org/wiki/Harmonic_table_note_layout)**
+One of the hexagonal cells in the grid at the center of the window, each corresponding to a musical note on the **[harmonic table](https://en.wikipedia.org/wiki/Harmonic_table_note_layout)**
 
-### Modulator
-A Low frequency oscillator or MIDI controller. Can be used to control most properties, by selecting 'Modulate' in the **control mode** menu next to the property name.
-When a property's **control mode** is set to **Modulate**, a button appears under the property, allowing you to edit the properties of the LFO or MIDI CC. These include:
-- **Modulator Type**
-  - Can be set to **Sin**, **Square**, **Random**, **Triangle**, **Sequence**, **Sawtooth**, **Reverse Sawtooth** or **Midi Control**
-- **Minimum Value**
-- **Maximum Value**
-- **Period**
-  - The time it takes the LFO to complete a cycle.
-- **Low Period** (Square only)
-  - The time spent every cycle at the minimum value
-- **High Period** (Square only)
-  - The time spent every cycle at the maximum value
-- **MIDI CC**
-    - The number of the MIDI control change to assign to this property.
-### Properties
+###  Properties
 Properties are located in the panels on the left and right sides of the window.
 - The lefthand panel contains **global** and **layer specific** properties.
 - The righthand panel contains properties relating to **individual tokens**.
-To change the **control mode** of a property, use the menu immediately to the right of the property name.
-- Properties followed by a * in this document can be controlled by **LFOs**.
+- Properties followed by a * in this document can be controlled by **Modchains**.
 - Properties followed by a ^ in this document can be **inherited** from the **global** or **layer** settings, and usually are by default.
-    - They can also be set to **Add** or **Multiply**. this adds or multiplies the **fixed** value of a property by its **inherited** value.
 
-### Global
+### Modchains
+The circular button next to each property is the **Edit Modchain** button. Clicking this opens a new subwindow in the bottom portion of Acheron, a node and wire based system for modulation and control of the that specific property.
+
+- Connect **Modchain Items** together with **wires** to modify the selected property's value.
+- **To disconnect a wire** drag from the start of the wire to the destination, as if plugging it in again.
+- To close the **Modchain Editor**, click the **"x"** button in the top right corner of the subwindow.
+- Modchains can be as simple or complex as you like.
+
+
+The following **Modchain Items** are present by default, and cannot be added or removed:
+- **Fixed Value**
+  - A single value that doesn't change (unless you change it). If this is connected directly to the **Output Node**, the value can be modified in the sidebar without opening the **Modchain Editor**.
+- **Inherited Value**
+  - The value of the same property, but one level higher. For example, the "Pulse Every" property of a Generate token inherits its value from the same property of the **Layer** it's on, which in turn inherits from the **Global** version of the proerty.
+- **Output Node**
+  - The large white "arrow in a box" icon on the right side of the Modchain subwindow. Attach a wire from a **Modchain Item** to this to set the value of the property being edited to the result of the selected output.
+  
+
+The remaining **Modchain Items** must be added manually, using the buttons at the bottom left of the **Modchain Editor** subwindow:
+- **LFO**
+   - A [Low Frequency Oscillator](https://en.wikipedia.org/wiki/Low-frequency_oscillation) to add movement to properties
+    - **Type**
+      - Can be set to **Sine**, **Square**, **Random**, **Triangle**, **Sawtooth**, or **Reverse Sawtooth**
+    - **Minimum Value**
+    - **Maximum Value**
+    - **Period**
+      - The time it takes the LFO to complete a cycle, in seconds.
+        - Divide the Tempo value by 60 to convert to beats per second, which is useful for creating LFOs with tempo synced periods.
+    - **Low Period** (Square only)
+      - The time spent every cycle at the minimum value
+    - **High Period** (Square only)
+      - The time spent every cycle at the maximum value
+
+- **Math**
+  - Combine two inputs using a mathematical operation.
+    - The operation can be set to: Add, Subtract, Multiply, Divide, or Power.
+
+- **Mix**
+  - Combine the top input with the bottom input, using the value (between 0 and 1) of the middle input to interpolate between them.
+  
+- **MIDI CC**
+  - Listens for MIDI Control Change messages from the specified CC number. Results are automatically converted from MIDI's 0 through 127 range to a more manageable 0 through 1. Use in combination with **Math** items to achieve different ranges.
+
+- **Sequence**
+  - An extendable list of user specified numbers that can be "scrolled" through with the **Percent** (using numbers in the range of 0 through 1) or **Index** (using numbers in the range of 0 through the *length* of the sequence) inputs.
+
+- **Control Value**
+  -  The value of *any other property* in Acheron. To use, click **Add Control Value**, then click the **Edit Modchain** button (now highlighted in yellow) next to the property you want to access.
+	
+### Global Properties
 The global tab in the lefthand panel defines global settings for the composition. It has the following user editable properties:
 
 - **Layer settings**
-  - **Key***
-    - When a key is selected, the notes in that key are highlighted, and note tokens not in the selected key won't play.
+  - **Key & Mode***
+    - Determines which notes are allowed to play. Set mode to none to allow all notes.
+    - When a mode is selected, the notes in that mode of the selected key are highlighted, and note tokens not in the selected mode won't play. 
+	- Performance mode also ignores notes outside the selected mode.
 - **Note settings**
   - **Transpose***
   - **Tempo*** (in beats per minute)
@@ -157,7 +159,7 @@ The global tab in the lefthand panel defines global settings for the composition
   - **Velocity***
     - MIDI note velocity. Usually controls the volume of notes.
   - **Emphasis***
-    - Overrides velocity on the first beat of each bar.
+    - Used instead of velocity on the first beat of each bar.
   - **Tempo Sync***
     - When **Tempo Sync** is on, **Note Length** is measured in **Ticks** (beats).
     - When **Tempo Sync** is off, **Note Length** is measured in seconds.
@@ -172,30 +174,41 @@ The global tab in the lefthand panel defines global settings for the composition
 
 ### Layer
 Each layer is its own separate hex grid.
+
 Layers can be used to play multiple instruments, at multiple tempos, or simply to create melodies that don't interact with each other.
+
 The layer controls are located at the top center of the window, from here you can select, create, delete, and rename layers.
+
 The layer tab in the lefthand panel controls the settings of the currently selected layer. It contains all of the same properties as the global tab (inherited from the global tab by default) as well as the following:
 
 - **MIDI channel*** (1-16)
 
 ### Playhead
 A red hex that moves across the grid, one hex at a time, each tick.
+
 Playheads are emitted by **generator tokens**.
+
 A midi note plays when a playhead enters a hex containing a **note token**.
-Playheads have the properties **direction** and **lifespan** (number of ticks before deletion)
+
+Playheads have a **direction** and a **lifespan** (number of ticks before deletion)
 - These properties are not directly editable by the user. instead, they are manipulated by placing **tokens**.
 
 ### Tokens
 Tokens create and manipulate playheads.
-You can place tokens on the selected hex using the **add token** button near the top of the righthand panel, or by **right clicking** on a hex, or with user definable **keyboard shortcuts**.
-You can remove tokens by clicking the **red x** at the top right of the panel of the desired token, or by **right clicking** on a hex, or by combining your user defined **keyboard shortcuts** with the **Alt key**.
-Pressing **delete** will remove all tokens from the selected hex.
-One way that Acheron differs from Elysium is that Acheron allows **multiple tokens of the same type on a single hex**.
-You may also **drag and drop** tokens from one location on the grid to another (hold shift while dragging to copy)
-Users can create their own tokens with json and javascript, for more information see the **[custom token documentation][3]**
 
-## Built in tokens
-Acheron currently comes with the following tokens:
+You can place tokens on the selected hex using the **add token** button near the top of the righthand panel, or by **right clicking/long pressing** on a hex, or with user definable **keyboard shortcuts**.
+
+You can place as many tokens on one hex as you want, including tokens of the same type.
+
+You can remove tokens by clicking the **red x** at the top right of the panel of the desired token, or by **right clicking** on a hex, or by combining your user defined **keyboard shortcuts** with the **Alt key**.
+
+Pressing **delete** will remove all tokens from the selected hex.
+
+You may also **drag and drop** tokens from one location on the grid to another. Hold **shift** while dragging to **copy** (this copies **all** tokens on a hex, including their property values and modchains.)
+
+Pay special attention to the **Gate** related properties described in the **Note** token section below, as these apply to all tokens (except **Generate**), and are an incredibly powerful tool, allowing for the creation of **branching paths** and other interesting effects. 
+
+## Types of Token:
 
 ### Note token
 Plays the midi note of the hex it is located on when entered by a playhead. It has the following properties, editable in the righthand panel:
@@ -208,13 +221,14 @@ Plays the midi note of the hex it is located on when entered by a playhead. It h
 - **Gate**:
     - Controls whether a token runs or is ignored in a deterministic manner.
     - Each time a token is entered by a playhead, the token's internal gate sequence is advanced by one. When the gate sequence reaches the end, it loops.
-      - **Gate Off***
+    - The simplest way to use gates is to set both gate on and gate off to one. This results in a token that alternates between on and off each time it's encountered by a playhead.
+	  - **Gate Off***
         - Number of times to ignore token. Runs first by default.
       - **Gate On***
         - Number of times to run token. Runs after gate off by default.
       - **Gate Offset***
         - Offsets the gate sequence.
-        - For example, if you set gate off to four, gate on to four, and gate offset to two, you get the sequence ( off, off, on, on, on, on, off, off )
+        - For example, if you set gate off to four, gate on to six, and gate offset to two, you get the sequence ( off, off, on, on, on, on, on, on, off, off )
     - **Velocity***^
       - MIDI note velocity. Usually controls the volume of notes.
     - **Emphasis***^
@@ -243,6 +257,7 @@ Changes the direction of any playhead that enters the hex it is located on. It h
 - **Direction***
 - **Gate***
   - See the gate section of the note token documentation.
+  - Applying Gates to rebound tokens is a quick way to create **branching paths**, leading to much more complex, but still deterministic compositions.
 
 ### Skip token
 Moves any playhead that enters it in the direction it's currently going (or the direction of a rebound token on the same hex) by the specified amount. Supports negative numbers, allowing a playhead to "skip backwards" in the opposite of its current direction. It has the following properties, editable in the righthand panel:
@@ -319,6 +334,13 @@ Rotates the direction of any playhead that enters its hex. Positive values rotat
 - **Gate***
   - See the gate section of the note token documentation.
 
-[1]: https://github.com/SongSing/acheron/blob/main/README.md
-[2]: https://github.com/SongSing/acheron/issues/new?assignees=&labels=bug&template=1-Bug_report.md
-[3]: https://github.com/SongSing/acheron/wiki/Custom-Token-Documentation
+### Shift token
+Shifts playheads horizontally, retaining direction. On the harmonic table, hexes that are horizontally adjacent are one semitone up/down from the starting hex. It has the following properties, editable in the righthand panel:
+- **Probability***
+  - See the probability section of the note token documentation.
+- **Shift Amount***
+  - Number of horizontal steps to move. Negative numbers move left. 
+- **Gate***
+  - See the gate section of the note token documentation.
+
+[1]: https://github.com/whisperdoll/acheron/issues/new?assignees=&labels=bug&template=1-Bug_report.md
