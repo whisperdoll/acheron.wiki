@@ -149,7 +149,7 @@ The global tab in the lefthand panel defines global settings for the composition
 - **Layer settings**
   - **Key & Mode***
     - Determines which notes are allowed to play. Set mode to none to allow all notes.
-    - When a mode is selected, the notes in that mode of the selected key are highlighted, and note tokens not in the selected mode won't play. 
+    - When a key is selected, the notes in the selected mode of that key are highlighted, and note tokens not in the selected mode won't play. 
 	- Performance mode also ignores notes outside the selected mode.
 - **Note settings**
   - **Transpose***
