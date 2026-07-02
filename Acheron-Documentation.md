@@ -250,17 +250,17 @@ Emits playheads in the chosen direction. It has the following properties, editab
   - Position in the cycle defined by **pulse every** at which playheads are emitted.
   - For example, if **pulse every** is set to four, and **offset** is set to one, the following pattern will result, with 0 representing the emission of a playhead: x0xxx0xxx0xxx0xx...
 
-### Rebound token
+### Redirect token
 Changes the direction of any playhead that enters the hex it is located on. It has the following properties, editable in the righthand panel:
 - **Probability***
   - See the probability section of the note token documentation.
 - **Direction***
 - **Gate***
   - See the gate section of the note token documentation.
-  - Applying Gates to rebound tokens is a quick way to create **branching paths**, leading to much more complex, but still deterministic compositions.
+  - Applying Gates to redirect tokens is a quick way to create **branching paths**, leading to much more complex, but still deterministic compositions.
 
-### Skip token
-Moves any playhead that enters it in the direction it's currently going (or the direction of a rebound token on the same hex) by the specified amount. Supports negative numbers, allowing a playhead to "skip backwards" in the opposite of its current direction. It has the following properties, editable in the righthand panel:
+### Jump token
+Moves any playhead that enters it in the direction it's currently going (or the direction of a redirect token on the same hex) by the specified amount. Supports negative numbers, allowing a playhead to "jump backwards" in the opposite of its current direction. It has the following properties, editable in the righthand panel:
 - **Probability***
   - see the probability section of the note token documentation.
 - **Skip Amount***
@@ -275,7 +275,7 @@ When a playhead enters a hex with a split token, a playhead is generated in ever
   - See the gate section of the note token documentation.
 - **Bounceback***
                 
-### Absorb token
+### Destroy token
 Deletes any playhead that enters its hex. It has the following properties, editable in the righthand panel:
 - **Probability***
   - See the probability section of the note token documentation.
