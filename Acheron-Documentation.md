@@ -9,6 +9,8 @@ The cross-platform web version of Acheron can be found [Here](https://www.whispe
 
 You can support the development of this software here: **https://www.patreon.com/whisperdoll**
 
+There is a tutorial video here: **https://youtu.be/ThQqyMMx2Xg?si=Z9mu9cEH3LtcVpRo**
+
 ### **Please note that Acheron is a MIDI sequencer, and as such produces no sound on its own.**
 
 You'll need a [Digital Audio Workstation](https://en.wikipedia.org/wiki/Digital_audio_workstation) (or other VST host/MIDI receiving application) and MIDI loopback driver (such as [loopmidi](https://www.tobias-erichsen.de/software/loopmidi.html) on Windows, or the built-in [IAC driver](https://support.apple.com/guide/audio-midi-setup/transfer-midi-information-between-apps-ams1013/mac) in the Audio/Midi Settings on Mac), or a MIDI interface and a physical MIDI device.
