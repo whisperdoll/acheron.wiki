@@ -9,7 +9,7 @@ The cross-platform web version of Acheron can be found [Here](https://www.whispe
 
 You can support the development of this software here: **https://www.patreon.com/whisperdoll**
 
-There is a tutorial video here: **https://youtu.be/ThQqyMMx2Xg?si=Z9mu9cEH3LtcVpRo**
+There is a tutorial video here: **https://youtu.be/ThQqyMMx2Xg**
 
 ### **Please note that Acheron is a MIDI sequencer, and as such produces no sound on its own.**
 
