@@ -1,4 +1,4 @@
-# Acheron v2.1 Documentation
+# Acheron v2.2 Documentation
 
 [**Acheron**](https://www.whisperdoll.love/acheron/) is a web-based loose recreation of **[Elysium](https://github.com/mmower/elysium)**, part of a a small, unique family of MIDI sequencers based on a hexagonal grid of notes called the [**Harmonic Table**](https://en.wikipedia.org/wiki/Harmonic_table_note_layout).
 
